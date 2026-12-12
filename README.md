@@ -16,7 +16,7 @@ Python-Programm zur Erkennung von Textunterschieden zwischen zwei PDF-Dateien.
 Benötigte Bibliotheken installieren:
 
 ```bash
-pip install -r requirements.txt
+pip install pymupdf
 ```
 
 Anwendung starten:
